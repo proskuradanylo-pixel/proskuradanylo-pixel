@@ -1,6 +1,6 @@
 <!-- Animated banner -->
 
-<h1 align="center">Hi, I'm Danylo 👋</h1>
+<h1 align="center"> <!-- hello on the top of page --></h1>
 
 <p align="center">
   Software Engineering Student | C# / .NET
@@ -8,9 +8,7 @@
 
 ## About Me
 
-- Interested in software engineering and application architecture.
-- Currently developing my skills in C# and .NET.
-- Working on ETACS — Employee Tracking and Controlling System.
+<!-- info about me -->
 
 ## Technology Stack
 
@@ -30,10 +28,7 @@
 
 ## Current Project
 
-### ETACS — Employee Tracking and Controlling System
-
-An enterprise management system integrating human resources,
-payroll, accounting, and business process automation.
+<!-- info about project -->
 
 **Status:** In development.
 
