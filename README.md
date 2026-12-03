@@ -1,16 +1,38 @@
-## Hi there 👋
+<!-- Animated banner -->
 
-<!--
-**proskuradanylo-pixel/proskuradanylo-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Danylo 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Software Engineering Student | C# / .NET
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Interested in software engineering and application architecture.
+- Currently developing my skills in C# and .NET.
+- Working on ETACS — Employee Tracking and Controlling System.
+
+## Technology Stack
+
+<!-- Technology icons -->
+
+## Contribution Activity
+
+<!-- Pac-Man contribution graph -->
+
+## GitHub Statistics
+
+<!-- GitHub statistics cards -->
+
+## Current Project
+
+### ETACS — Employee Tracking and Controlling System
+
+An enterprise management system integrating human resources,
+payroll, accounting, and business process automation.
+
+**Status:** In development.
+
+## Connect with Me
+
+<!-- Social links -->
