@@ -1,4 +1,6 @@
-<!-- Animated banner -->
+<p align="center">
+  <img src="https://github.com/proskuradanylo-pixel/proskuradanylo-pixel/blob/main/winter-train.gif?raw=true" alt="Winter train banner" width="100%">
+</p>
 
 <h1 align="center"> <!-- hello on the top of page --></h1>
 
