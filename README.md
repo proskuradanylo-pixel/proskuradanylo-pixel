@@ -2,21 +2,25 @@
   <img src="https://github.com/proskuradanylo-pixel/proskuradanylo-pixel/blob/main/winter-train.gif?raw=true" alt="Winter train banner" width="100%">
 </p>
 
-<h1 align="center"> <!-- hello on the top of page --></h1>
+## 👋 About Me
 
-<p align="center">
-  Software Engineering Student | C# / .NET
-</p>
+> I'm a Software Engineering student at Taras Shevchenko National University of Kyiv.
+>
+> My main focus is C# and .NET development, software architecture, and building reliable applications.
+>
+> Currently working on ETACS — an enterprise management system.
 
-## About Me
+## 💻 Technology Stack
 
-<!-- info about me -->
+**Languages & Frameworks**
 
-## Technology Stack
+<img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" height="48" />
 
-<!-- Technology icons -->
+**Development Tools**
 
-## Contribution Activity
+<img src="https://skillicons.dev/icons?i=visualstudio,git,github,githubactions&theme=dark" />
+
+## 🎮 Contribution Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/proskuradanylo-pixel/proskuradanylo-pixel/output/pacman-contribution-graph-dark.svg">
@@ -31,8 +35,6 @@
 ## Current Project
 
 <!-- info about project -->
-
-**Status:** In development.
 
 ## Connect with Me
 
