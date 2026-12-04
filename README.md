@@ -12,7 +12,9 @@
 
 **Languages & Frameworks**
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" height="48" />
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" height="48" /><img src="./sql.svg" height="48" alt="SQL" />
+</p>
 
 **Development Tools**
 
