@@ -4,9 +4,11 @@
 
 ## 👋 About Me
 
-> I'm a Software Engineering student at Taras Shevchenko National University of Kyiv.
+> I'm a Software Engineering student at Taras Shevchenko National University of Kyiv, primarily focused on software development using C#, .NET, and SQL.
 >
-> My main focus is C# and .NET development, software architecture, and building reliable applications.
+> My interests include software architecture, database design, system engineering, and enterprise application development.
+>
+> I'm focused on building reliable, scalable, and maintainable software while continuously expanding my technical knowledge and practical experience.
 
 ## 💻 Technology Stack
 
