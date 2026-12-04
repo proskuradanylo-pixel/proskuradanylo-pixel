@@ -7,8 +7,6 @@
 > I'm a Software Engineering student at Taras Shevchenko National University of Kyiv.
 >
 > My main focus is C# and .NET development, software architecture, and building reliable applications.
->
-> Currently working on ETACS — an enterprise management system.
 
 ## 💻 Technology Stack
 
