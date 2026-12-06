@@ -31,9 +31,12 @@
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/proskuradanylo-pixel/proskuradanylo-pixel/output/pacman-contribution-graph.svg">
 </picture>
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
-<!-- GitHub statistics cards -->
+<p align="center">
+  <img height="195" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=proskuradanylo-pixel&show_icons=true&hide_rank=true&custom_title=GitHub%20Stats&bg_color=101522&title_color=a78bfa&text_color=c9d1d9&icon_color=a78bfa&border_color=35364e&border_radius=8" />&nbsp;
+  <img height="195" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=proskuradanylo-pixel&background=101522&border=35364e&stroke=35364e&ring=a78bfa&fire=a78bfa&currStreakNum=a78bfa&sideNums=c9d1d9&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=8b949e&border_radius=8" />
+</p>
 
 ## Current Project
 
