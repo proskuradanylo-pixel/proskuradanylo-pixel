@@ -44,6 +44,10 @@
   <img src="./etacs-card.svg" alt="ETACS project" width="100%" />
 </p>
 
-## Connect with Me
+## 🔗 Connect with Me
 
-<!-- Social links -->
+<p align="center">
+  <a href="mailto:proskuradanylo.work@gmail.com">
+    <img src="./email-card.svg" alt="Contact me via email" width="360" />
+  </a>
+</p>
