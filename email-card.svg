@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="84" viewBox="0 0 360 84" role="img" aria-labelledby="title desc">
+  <title id="title">Email</title>
+  <desc id="desc">Contact me via email: proskuradanylo.work@gmail.com</desc>
+  <rect x="0.5" y="0.5" width="359" height="83" rx="9" fill="#101522" stroke="#35364e"/>
+  <rect x="16" y="17" width="50" height="50" rx="10" fill="#20273b"/>
+  <g fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="28" y="33" width="26" height="18" rx="3"/>
+    <path d="m29 35 12 9 12-9"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="81" y="35" font-size="16" font-weight="600" fill="#a78bfa">Email</text>
+    <text x="81" y="55" font-size="13.5" fill="#c9d1d9">proskuradanylo.work@gmail.com</text>
+  </g>
+</svg>
