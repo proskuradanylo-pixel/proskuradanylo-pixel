@@ -46,8 +46,8 @@
 
 ## 🔗 Connect with Me
 
-<p align="center">
-  <a href="mailto:proskuradanylo.work@gmail.com">
-    <img src="./email-card.svg" alt="Contact me via email" width="360" />
-  </a>
-</p>
+**✉️ Email**
+
+```
+proskuradanylo.work@gmail.com
+```
