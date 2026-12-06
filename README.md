@@ -38,9 +38,11 @@
   <img height="195" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=proskuradanylo-pixel&background=101522&border=35364e&stroke=35364e&ring=a78bfa&fire=a78bfa&currStreakNum=a78bfa&sideNums=c9d1d9&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=8b949e&border_radius=8" />
 </p>
 
-## Current Project
+## 📂 Current Project
 
-<!-- info about project -->
+<p align="center">
+  <img src="./etacs-card.svg" alt="ETACS project" width="100%" />
+</p>
 
 ## Connect with Me
 
