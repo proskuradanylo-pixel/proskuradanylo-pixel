@@ -44,6 +44,12 @@ I'm focused on building reliable, scalable, and maintainable software while cont
   <img src="./etacs-card.svg" alt="ETACS project" width="100%" />
 </p>
 
+## 📁 Featured Projects
+
+<p align="center">
+  <i>Something new is coming...</i>
+</p>
+
 ## 🔗 Connect with Me
 
 **✉️ Email**
