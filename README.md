@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/proskuradanylo-pixel/proskuradanylo-pixel/blob/main/autumn-train.gif?raw=true" alt="Autumn train banner" width="100%">
+  <img src="https://github.com/proskuradanylo-pixel/proskuradanylo-pixel/blob/main/winter-train.gif?raw=true" alt="Winter train banner" width="100%">
 </p>
 
 ## 👋 About Me
