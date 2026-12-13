@@ -47,7 +47,7 @@ I'm focused on building reliable, scalable, and maintainable software while cont
 ## 📁 Featured Projects
 
 <p align="center">
-  <i>Something new is coming...</i>
+  <i>ETACS and more projects are coming soon...</i>
 </p>
 
 ## 🔗 Connect with Me
