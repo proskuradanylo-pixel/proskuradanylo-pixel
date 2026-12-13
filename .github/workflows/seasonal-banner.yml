@@ -1,0 +1,120 @@
+name: Update seasonal banner
+
+on:
+  schedule:
+    - cron: "15 0 * * *"
+      timezone: "Europe/Kyiv"
+
+  workflow_dispatch:
+    inputs:
+      season:
+        description: "Select season"
+        required: true
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - winter
+          - spring
+          - summer
+          - autumn
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seasonal-banner
+  cancel-in-progress: false
+
+jobs:
+  update-banner:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Update seasonal banner
+        env:
+          SELECTED_SEASON: ${{ inputs.season || 'auto' }}
+        run: |
+          python3 <<'PY'
+          import os
+          import re
+          from pathlib import Path
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          # визначення поточного місяця за київським часом
+          month = datetime.now(ZoneInfo("Europe/Kyiv")).month
+          season = os.environ["SELECTED_SEASON"]
+
+          # автоматичне визначення сезону
+          if season == "auto":
+              if month in (12, 1, 2):
+                  season = "winter"
+              elif month in (3, 4, 5):
+                  season = "spring"
+              elif month in (6, 7, 8):
+                  season = "summer"
+              else:
+                  season = "autumn"
+
+          # перевірка вибраного сезону
+          if season not in ("winter", "spring", "summer", "autumn"):
+              raise ValueError("Invalid season")
+
+          # перевірка наявності анімації
+          banner = Path(f"{season}-train.gif")
+
+          if not banner.is_file():
+              raise FileNotFoundError(banner)
+
+          # оновлення посилання на банер у README
+          readme = Path("README.md")
+          content = readme.read_text(encoding="utf-8")
+
+          pattern = (
+              r'(src="https://github\.com/proskuradanylo-pixel/'
+              r'proskuradanylo-pixel/blob/main/)'
+              r'(winter|spring|summer|autumn)'
+              r'(-train\.gif\?raw=true")'
+          )
+
+          updated, count = re.subn(
+              pattern,
+              lambda m: m.group(1) + season + m.group(3),
+              content
+          )
+
+          if count != 1:
+              raise RuntimeError("Expected exactly one banner link")
+
+          updated = re.sub(
+              r'alt="(?:Winter|Spring|Summer|Autumn) train banner"',
+              f'alt="{season.capitalize()} train banner"',
+              updated
+          )
+
+          # збереження лише за наявності змін
+          if updated != content:
+              readme.write_text(updated, encoding="utf-8")
+
+          print(f"Selected season: {season}")
+          PY
+
+      - name: Commit and push changes
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Banner is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md
+          git commit -m "Update seasonal profile banner"
+          git push origin main
